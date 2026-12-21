@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+    <title>Campus Event Hub - Home</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="author" content="Doaa Abusharar" />
+    <meta name="description" content="Campus Event Hub - Phase 2 Full-Stack Web Project" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" type="text/css" rel="stylesheet" />
+</head>
+<body data-page="home">
+
+    <div id="header">
+        <h1>Campus Event Hub</h1>
+        <p>University Web and Networking Project (CNC111)</p>
+        <div id="weather-box">Borg El Arab Live Weather: Loading...</div>
+    </div>
+
+    <div id="nav">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </div>
+
+    <div id="main-content">
+        <h2>Upcoming Sessions</h2>
+        <div id="events-container">
+            <p class="status-msg">Loading events from server...</p>
+        </div>
+
+        <div class="table-section">
+            <table>
+                <caption>Attendance Summary Table (Live from Database)</caption>
+                <thead>
+                    <tr>
+                        <th>Event Name</th>
+                        <th>Category</th>
+                        <th>Registered Students</th>
+                    </tr>
+                </thead>
+                <tbody id="attendance-body">
+                    <tr>
+                        <td colspan="3">Loading attendance data...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Campus Announcements (XML Feed)</h2>
+        <div id="announcements-container">
+            <p class="status-msg">Loading XML announcements...</p>
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>Built for Network and Web Programming (CNC111) &copy; 2026 | Doaa Abusharar (320250321)</p>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>

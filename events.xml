@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<announcements>
+    <announcement id="1">
+        <title>Phase 2 Lab Discussions</title>
+        <date>Fall 2026 - Final Week</date>
+        <message>Please bring printed copies of your evaluation sheet and documentation to your assigned lab.</message>
+    </announcement>
+    <announcement id="2">
+        <title>Outdoor Event Weather Advisory</title>
+        <date>Updated Daily</date>
+        <message>Check the live Borg El Arab weather badge in the header before attending quad sessions.</message>
+    </announcement>
+</announcements>
